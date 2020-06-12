@@ -1,0 +1,2 @@
+- [Python setup](python-setup.md)
+- [Jupytext](jupytext.md)
