@@ -1,2 +1,2 @@
-- [Python setup](python-setup.md)
-- [Jupytext](jupytext.md)
+- [Python setup](https://github.com/Memcys/DIY-Python/wiki/python-setup)
+- [Jupytext](https://github.com/Memcys/DIY-Python/wiki/jupytext)
