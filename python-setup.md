@@ -27,7 +27,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 
 交互模式下，输入
 ```
-quit
+quit()
 ```
 或快捷键 `Ctrl + D` 退出交互模式。
 
@@ -46,10 +46,16 @@ python -m venv /path/to/wherever/you/like
 
 - 目前 Win10 路径中的 `/` 和 `\` 均可使用。
 
-每次使用虚拟环境前，需**激活**虚拟环境：
-```
-source /path/to/last/directory/bin/activate
-```
+每次使用虚拟环境前，需**激活**虚拟环境；参见 https://docs.python.org/3/tutorial/venv.html#creating-virtual-environments。
+
+- Unix 或 MacOS 中命令行输入：
+    ```
+    source /path/to/last/directory/bin/activate
+    ```
+- Windows 中在命令行输入：
+    ```
+    \path\to\last\directory\Scripts\activate.bat
+    ```
 随后可以通过
 ```
 deactivate
@@ -81,7 +87,7 @@ pip install some-package
 pip search some-package
 pip uninstall some-package
 ```
-等。`-U` 或 `--upgrade` 表示升级；安装是也可以添加该选项。
+等。`-U` 或 `--upgrade` 表示升级；安装时也可以添加该选项。
 
 
 ***
