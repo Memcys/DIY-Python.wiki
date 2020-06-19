@@ -5,7 +5,7 @@ wiki 速览
 ----
 - Python 环境搭建请参见 [Python setup](https://github.com/Memcys/DIY-Python/wiki/python-setup)。在本地安装前，可利用在线环境测试，如
     - [CoCalc](https://cocalc.com/)
-    - 本项目所使用的 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Memcys/DIY-Python/master?filepath=demo)
+    - 本项目所使用的 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Memcys/DIY-Python/master)
 - `.py` 和 `.ipynb` 文件关联同步请参见 [Jupytext](https://github.com/Memcys/DIY-Python/wiki/jupytext)
 - 关于数据可视化请参见 [Matplotlib](https://github.com/Memcys/DIY-Python/wiki/matplotlib)
 
