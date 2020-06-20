@@ -7,8 +7,12 @@ wiki 速览
     - [CoCalc](https://cocalc.com/)
     - 本项目所使用的 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/Memcys/DIY-Python/master)
 - `.py` 和 `.ipynb` 文件关联同步请参见 [Jupytext](https://github.com/Memcys/DIY-Python/wiki/jupytext)
-- 关于数据可视化请参见 [Matplotlib](https://github.com/Memcys/DIY-Python/wiki/matplotlib)
-
+- 科学计算/数据可视化包特色简介
+    - [Astropy](https://github.com/Memcys/DIY-Python/wiki/astropy)
+    - [Pandas](https://github.com/Memcys/DIY-Python/wiki/pandas)
+    - [Matplotlib](https://github.com/Memcys/DIY-Python/wiki/matplotlib)
+- [面向对象极简介](https://github.com/Memcys/DIY-Python/wiki/object-oriented)
+- [安装自定义包](https://github.com/Memcys/DIY-Python/wiki/custom-package)
 
 MOOC 课程推荐
 ------------
