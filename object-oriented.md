@@ -72,3 +72,9 @@ class DerivedClassName(Base1, Base2, ...):
     <statement-N>
 ```
 可以继承一个或多个父类。
+
+
+Do It Yourself
+--------------
+- [ ] 创建一个自己的类
+- [ ] 创建该类的实例

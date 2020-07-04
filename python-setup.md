@@ -89,6 +89,16 @@ pip uninstall some-package
 ```
 等。`-U` 或 `--upgrade` 表示升级；安装时也可以添加该选项。
 
+通过
+```
+pip list --outdated
+```
+可以查看有更新的包。
+
+[一条 issue](https://github.com/pypa/pip/issues/3819)中展示了更新所有可更新包的多种可能的命令。
+
+**注意**：除非使用**虚拟环境**，否则不建议更新所有包，尤其是在 *nix 系统中。
+
 
 ***
 Do It Yourself

@@ -5,5 +5,6 @@
     - [Matplotlib](https://github.com/Memcys/DIY-Python/wiki/matplotlib)
     - [Pandas](https://github.com/Memcys/DIY-Python/wiki/pandas)
 - [OOP](https://github.com/Memcys/DIY-Python/wiki/object-oriented)
+- [Accelerating](https://github.com/Memcys/DIY-Python/wiki/accelerating-python)
 - [packaging](https://github.com/Memcys/DIY-Python/wiki/custom-package)
 - [Jupytext](https://github.com/Memcys/DIY-Python/wiki/jupytext)

@@ -1,5 +1,5 @@
 # 安装自定义的包
-详细请参见 [Python Packaging User Guide](https://packaging.python.org/). 本节参考其中的 [Installing Packages](https://packaging.python.org/tutorials/installing-packages/).
+关于 [Python package](https://docs.python.org/3/tutorial/modules.html#packages) 的打包和安装，详细请参见 [Python Packaging User Guide](https://packaging.python.org/). 本节参考其中的 [Installing Packages](https://packaging.python.org/tutorials/installing-packages/).
 
 **注意**：
 
@@ -20,11 +20,11 @@ package
 ```bash
 python setup.py install
 ```
-如果运行结果为
+如果运行结果最后一行显示类似
 ```
 Finished processing dependencies for package==0.1
 ```
-则安装成功。
+的提示，则安装成功。
 
 使用
 ----
@@ -32,6 +32,13 @@ Finished processing dependencies for package==0.1
 ```python
 import package
 ```
-引用该包。
+导入并使用该包。
 
 文件 `demo/path.ipynb` 给出了一个使用示例。
+
+***
+Do It Yourself
+--------------
+- [ ] 在 `package/` 中添加一个子模块 (`.py` 文件)
+- [ ] 重新[安装](https://github.com/Memcys/DIY-Python/wiki/custom-package#安装)包 `package`
+- [ ] 在其他的 `Python` 文件中[导入新添加的子模块](https://github.com/Memcys/DIY-Python/wiki/custom-package#使用)
